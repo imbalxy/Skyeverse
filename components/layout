@@ -1,0 +1,16 @@
+// components/Layout.js (The skeleton of your site)
+export default function Layout({ children }) {
+  return (
+    <div className="min-h-screen bg-black text-white">
+      <nav className="p-6 flex justify-between items-center border-b border-gray-800">
+        <h1 className="text-xl font-bold tracking-tighter">SKYEVERSE RECORDS</h1>
+        <div className="space-x-6 text-sm uppercase tracking-widest">
+          <a href="#about" className="hover:text-gray-400">About</a>
+          <a href="#catalog" className="hover:text-gray-400">Catalog</a>
+          <a href="#contact" className="hover:text-gray-400">Business</a>
+        </div>
+      </nav>
+      <main>{children}</main>
+    </div>
+  );
+}
